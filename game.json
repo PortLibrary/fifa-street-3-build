@@ -1,0 +1,13 @@
+{
+  "repo": "FStreet3iOS",
+  "revision": "36f05283324fffb68f7a49c23d0ebf07ce9f654d",
+  "title": "FIFA Street 3",
+  "disc": "1",
+  "media": "7E7B76ED",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "1b4cd0fd2973fdea5f4f8b4907c6db67fb061c4173193c22144dd027b0a5d792"
+    }
+  ]
+}
